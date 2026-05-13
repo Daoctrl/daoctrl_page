@@ -1,0 +1,125 @@
+body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(to bottom right, #0f172a, #1e293b);
+        color: #f1f5f9;
+        display: flex;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      .sidebar {
+        width: 30%;
+        padding: 3rem 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+      }
+
+      .sidebar h1 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+        color: white;
+      }
+
+      .sidebar p {
+        font-size: 1rem;
+        color: #94a3b8;
+      }
+
+      .sidebar nav ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 6rem;
+        margin-left: 4rem;
+      }
+
+      .sidebar nav li {
+        margin-bottom: 1.5rem;
+      }
+
+      .sidebar nav a {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+      }
+
+      .sidebar nav a:hover {
+        color: #38bdf8;
+      }
+
+
+      main {
+        margin-left: 35%;
+        padding: 4rem 2rem;
+        height: 100vh;
+        overflow-y: auto;
+        flex: 1;
+      }
+
+      section {
+        margin-bottom: 4rem;
+      }
+
+      .section h2 {
+        font-size: 1.75rem;
+        border-bottom: 2px solid #3b82f6;
+        padding-bottom: 0.5rem;
+        margin-bottom: 2rem;
+      }
+
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+      }
+
+      .card {
+        background-color: #334155;
+        border-radius: 8px;
+        padding: 1.5rem;
+        flex: 1 1 300px;
+        transition: background 0.3s;
+      }
+
+      .card:hover {
+        background-color: #475569;
+      }
+
+      .card h3 {
+        margin-top: 0;
+      }
+
+      .card a {
+        color: #93c5fd;
+        text-decoration: none;
+      }
+
+      .card a:hover {
+        text-decoration: underline;
+      }
+
+      .skill-list {
+        list-style: none;
+        padding: 0;
+        line-height: 2;
+      }
+
+      .sidebar footer{
+        text-align: center;
+        flex-grow: initial;
+        position: absolute;
+        right: 5%;
+        top: 82%;
+        padding: 2rem;
+        font-size: 0.9rem;
+        color: #94a3b8;
+        
+
+      }
+      
